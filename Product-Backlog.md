@@ -4,7 +4,7 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 
 **Required for Dec 7:** 20 of 20 items done, 65 of 65 story points.
 
-**Total backlog:** 33 PBIs (27 work items + 6 epics), 23 work items done (73 of 89 story points), 1 epic closed.
+**Total backlog:** 33 PBIs (27 work items + 6 epics), 24 work items done (76 of 89 story points), 2 epics closed.
 
 ## Completed
 
@@ -33,6 +33,7 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 | [#21](PBI-21-Foraging-skill-and-plant-nodes) | Foraging skill and plant nodes | Feature | Optional | 2 | Done |
 | [#22](PBI-22-HUD) | HUD | Feature | Optional | 3 | Done |
 | [#23](PBI-23-Gear-shop-armor-tool-and-bag-upgrades) | Gear shop – armor, tool, and bag upgrades | Feature | Optional | 3 | Done |
+| [#24](PBI-24-Select-and-import-art-asset-pack) | Select and import art asset pack | Knowledge Acquisition | Optional | 3 | Done |
 
 ## Open: Required (Dec 7)
 
@@ -40,9 +41,7 @@ _None. Every item here is done._
 
 ## Open: Optional
 
-| # | PBI | Type | Priority | Points | Status |
-|---|---|---|---|---|---|
-| [#24](PBI-24-Select-and-import-art-asset-pack) | Select and import art asset pack | Knowledge Acquisition | Optional | 3 | Not started |
+_None. Every optional item is done._
 
 ## Open: Future
 
@@ -56,7 +55,7 @@ _None. Every item here is done._
 
 | # | PBI | Type | Priority | Points | Status |
 |---|---|---|---|---|---|
-| [#28](PBI-28-Expanded-open-world) | Expanded open world | Epic | Future | 13 | Not started |
+| [#28](PBI-28-Expanded-open-world) | Expanded open world | Epic | Future | 13 | Done (built without child PBIs) |
 | [#29](PBI-29-Crafting-system) | Crafting system | Epic | Future | 13 | Not started |
 | [#30](PBI-30-Core-Gameplay) | Core Gameplay | Epic | Required (Dec 7) | 24 | Required work done (6/7 done) |
 | [#31](PBI-31-Progression) | Progression | Epic | Required (Dec 7) | 20 | Required work done (6/7 done) |
@@ -65,8 +64,7 @@ _None. Every item here is done._
 
 ### [Expanded open world](PBI-28-Expanded-open-world)
 
-| # | PBI | Type | Priority | Points | Status |
-|---|---|---|---|---|---|
+_No child PBIs. The epic was built directly in PR [#58](https://github.com/jccampbell3/Project-Shift/pull/58)._
 
 ### [Crafting system](PBI-29-Crafting-system)
 
@@ -123,4 +121,4 @@ _None. Every item here is done._
 | # | PBI | Type | Priority | Points | Status |
 |---|---|---|---|---|---|
 | [#1](PBI-1-Initial-project-setup) | Initial project setup | Tech Debt | Required (Dec 7) | 3 | Done |
-| [#24](PBI-24-Select-and-import-art-asset-pack) | Select and import art asset pack | Knowledge Acquisition | Optional | 3 | Not started |
+| [#24](PBI-24-Select-and-import-art-asset-pack) | Select and import art asset pack | Knowledge Acquisition | Optional | 3 | Done |

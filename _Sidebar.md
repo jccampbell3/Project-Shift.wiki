@@ -2,7 +2,7 @@
 
 **[Product Backlog](Product-Backlog)**
 
-**[Expanded open world](PBI-28-Expanded-open-world)**
+**✅ [Expanded open world](PBI-28-Expanded-open-world)**
 
 
 **[Crafting system](PBI-29-Crafting-system)**
@@ -48,4 +48,4 @@
 **Other**
 
 - ✅ [#1 Initial project setup](PBI-1-Initial-project-setup)
-- [#24 Select and import art asset pack](PBI-24-Select-and-import-art-asset-pack)
+- ✅ [#24 Select and import art asset pack](PBI-24-Select-and-import-art-asset-pack)
