@@ -4,7 +4,7 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 
 **Required for Dec 7:** 21 of 21 items done, 66 of 66 story points.
 
-**Total backlog:** 34 PBIs (28 work items + 6 epics), 28 work items done (90 of 90 story points), 3 epics closed.
+**Total backlog:** 34 PBIs (28 work items + 6 epics), 28 work items done (90 of 90 story points), all 6 epics closed.
 
 ## Completed
 
@@ -57,10 +57,10 @@ _None. Every future item is done._
 |---|---|---|---|---|---|
 | [#28](PBI-28-Expanded-open-world) | Expanded open world | Epic | Future | 13 | Done (built without child PBIs) |
 | [#29](PBI-29-Crafting-system) | Crafting system | Epic | Future | 13 | Done (built with #26, no child PBIs) |
-| [#30](PBI-30-Core-Gameplay) | Core Gameplay | Epic | Required (Dec 7) | 24 | All child PBIs done (7/7 done) |
-| [#31](PBI-31-Progression) | Progression | Epic | Required (Dec 7) | 20 | All child PBIs done (7/7 done) |
+| [#30](PBI-30-Core-Gameplay) | Core Gameplay | Epic | Required (Dec 7) | 24 | Done (7/7 done) |
+| [#31](PBI-31-Progression) | Progression | Epic | Required (Dec 7) | 20 | Done (7/7 done) |
 | [#32](PBI-32-Economy) | Economy | Epic | Required (Dec 7) | 15 | Done (5/5 done) |
-| [#33](PBI-33-Rifts) | Rifts | Epic | Required (Dec 7) | 24 | All child PBIs done (6/6 done) |
+| [#33](PBI-33-Rifts) | Rifts | Epic | Required (Dec 7) | 24 | Done (6/6 done) |
 
 ### [Expanded open world](PBI-28-Expanded-open-world)
 

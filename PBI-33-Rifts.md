@@ -2,12 +2,13 @@
 
 | | |
 |---|---|
-| **Status** | All child PBIs done (6/6 done) |
+| **Status** | Done (6/6 done) |
 | **Type** | Epic |
 | **Priority** | Required (Dec 7) |
 | **Sprint** | Backlog (unscheduled) |
 | **Story Points** | 24 |
 | **GitHub Issue** | [#33](https://github.com/jccampbell3/Project-Shift/issues/33) |
+| **Closed** | 2026-12-01 (closed by hand once every child PBI was closed) |
 | **Points Done** | 24 / 24 (all children, incl. optional/future) |
 
 ## User Story
