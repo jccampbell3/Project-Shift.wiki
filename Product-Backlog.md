@@ -4,9 +4,9 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 
 **Required for Dec 7:** 21 of 21 items done, 66 of 66 story points.
 
-**Sprint 2 (Dec 1 – Dec 7):** 0 of 8 committed items done (0 of 33 story points), plus 4 stretch items (14 story points).
+**Sprint 2 (Dec 1 – Dec 7):** 1 of 8 committed items done (8 of 33 story points), plus 4 stretch items (14 story points).
 
-**Total backlog:** 50 PBIs (41 work items + 9 epics), 29 work items done (95 of 142 story points), 6 of 9 epics closed.
+**Total backlog:** 50 PBIs (41 work items + 9 epics), 30 work items done (103 of 142 story points), 6 of 9 epics closed.
 
 ## Completed
 
@@ -41,12 +41,12 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 | [#27](PBI-27-Ranged-combat) | Ranged combat | Feature | Future | 5 | Done |
 | [#59](PBI-59-Remove-test-starting-coins) | Remove test starting coins | Tech Debt | Required (Dec 7) | 1 | Done |
 | [#64](PBI-64-Game-feel-touch-ups) | Game feel touch-ups | Feature | Polish (before Sprint 2) | 5 | Done |
+| [#66](PBI-66-Branching-2D-rift-layouts) | Branching 2D rift layouts | Feature | Sprint 2 | 8 | Done |
 
 ## Open: Sprint 2 (committed)
 
 | # | PBI | Type | Priority | Points | Status |
 |---|---|---|---|---|---|
-| [#66](PBI-66-Branching-2D-rift-layouts) | Branching 2D rift layouts | Feature | Sprint 2 | 8 | Open |
 | [#67](PBI-67-Rift-room-library-expansion) | Rift room library expansion | Feature | Sprint 2 | 5 | Open |
 | [#71](PBI-71-Ranged-enemy-Spitter) | Ranged enemy (Spitter) | Feature | Sprint 2 | 3 | Open |
 | [#72](PBI-72-Flying-enemy-Bat) | Flying enemy (Bat) | Feature | Sprint 2 | 3 | Open |
@@ -86,7 +86,7 @@ _None. Every future item is done._
 | [#31](PBI-31-Progression) | Progression | Epic | Required (Dec 7) | 20 | Done (7/7 done) |
 | [#32](PBI-32-Economy) | Economy | Epic | Required (Dec 7) | 15 | Done (5/5 done) |
 | [#33](PBI-33-Rifts) | Rifts | Epic | Required (Dec 7) | 24 | Done (6/6 done) |
-| [#78](PBI-78-Rift-Expansion) | Rift Expansion | Epic | Sprint 2 | 24 | Open (0/5 done) |
+| [#78](PBI-78-Rift-Expansion) | Rift Expansion | Epic | Sprint 2 | 24 | Open (1/5 done) |
 | [#79](PBI-79-Enemy-Variety) | Enemy Variety | Epic | Sprint 2 | 12 | Open (0/4 done) |
 | [#80](PBI-80-Game-Shell-Story) | Game Shell & Story | Epic | Sprint 2 | 11 | Open (0/3 done) |
 
@@ -147,7 +147,7 @@ _No child PBIs. The epic was built together with [#26](PBI-26-Skill-milestone-un
 
 | # | PBI | Type | Priority | Points | Status |
 |---|---|---|---|---|---|
-| [#66](PBI-66-Branching-2D-rift-layouts) | Branching 2D rift layouts | Feature | Sprint 2 | 8 | Open |
+| [#66](PBI-66-Branching-2D-rift-layouts) | Branching 2D rift layouts | Feature | Sprint 2 | 8 | Done |
 | [#67](PBI-67-Rift-room-library-expansion) | Rift room library expansion | Feature | Sprint 2 | 5 | Open |
 | [#68](PBI-68-Rift-modifiers) | Rift modifiers | Feature | Sprint 2 (stretch) | 3 | Open |
 | [#69](PBI-69-Biomethemed-rifts) | Biome-themed rifts | Feature | Sprint 2 (stretch) | 3 | Open |

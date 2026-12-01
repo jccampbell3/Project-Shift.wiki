@@ -47,7 +47,7 @@
 
 **⬜ [Rift Expansion](PBI-78-Rift-Expansion)**
 
-- ⬜ [#66 Branching 2D rift layouts](PBI-66-Branching-2D-rift-layouts)
+- ✅ [#66 Branching 2D rift layouts](PBI-66-Branching-2D-rift-layouts)
 - ⬜ [#67 Rift room library expansion](PBI-67-Rift-room-library-expansion)
 - ⬜ [#68 Rift modifiers](PBI-68-Rift-modifiers) *(stretch)*
 - ⬜ [#69 Biome-themed rifts](PBI-69-Biomethemed-rifts) *(stretch)*
