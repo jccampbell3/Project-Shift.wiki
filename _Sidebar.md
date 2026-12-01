@@ -5,7 +5,7 @@
 **✅ [Expanded open world](PBI-28-Expanded-open-world)**
 
 
-**[Crafting system](PBI-29-Crafting-system)**
+**✅ [Crafting system](PBI-29-Crafting-system)**
 
 
 **[Core Gameplay](PBI-30-Core-Gameplay)**
@@ -16,7 +16,7 @@
 - ✅ [#5 Melee attack](PBI-5-Melee-attack)
 - ✅ [#6 Basic enemy](PBI-6-Basic-enemy)
 - ✅ [#22 HUD](PBI-22-HUD)
-- [#27 Ranged combat](PBI-27-Ranged-combat)
+- ✅ [#27 Ranged combat](PBI-27-Ranged-combat)
 
 **[Progression](PBI-31-Progression)**
 
@@ -26,7 +26,7 @@
 - ✅ [#10 Agility skill](PBI-10-Agility-skill)
 - ✅ [#20 Auto-save in hub](PBI-20-Auto-save-in-hub)
 - ✅ [#21 Foraging skill and plant nodes](PBI-21-Foraging-skill-and-plant-nodes)
-- [#26 Skill milestone unlocks](PBI-26-Skill-milestone-unlocks)
+- ✅ [#26 Skill milestone unlocks](PBI-26-Skill-milestone-unlocks)
 
 **✅ [Economy](PBI-32-Economy)**
 
@@ -43,9 +43,10 @@
 - ✅ [#15 Rift room chunks and spawns](PBI-15-Rift-room-chunks-and-spawns)
 - ✅ [#17 Mini-boss with dual exits](PBI-17-Mini-boss-with-dual-exits)
 - ✅ [#18 Death penalty and keep slot](PBI-18-Death-penalty-and-keep-slot)
-- [#25 Special rifts with power-ups](PBI-25-Special-rifts-with-power-ups)
+- ✅ [#25 Special rifts with power-ups](PBI-25-Special-rifts-with-power-ups)
 
 **Other**
 
 - ✅ [#1 Initial project setup](PBI-1-Initial-project-setup)
 - ✅ [#24 Select and import art asset pack](PBI-24-Select-and-import-art-asset-pack)
+- ✅ [#59 Remove test starting coins](PBI-59-Remove-test-starting-coins)

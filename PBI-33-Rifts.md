@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Status** | Required work done (5/6 done) |
+| **Status** | All child PBIs done (6/6 done) |
 | **Type** | Epic |
 | **Priority** | Required (Dec 7) |
 | **Sprint** | Backlog (unscheduled) |
 | **Story Points** | 24 |
 | **GitHub Issue** | [#33](https://github.com/jccampbell3/Project-Shift/issues/33) |
-| **Points Done** | 19 / 24 (all children, incl. optional/future) |
+| **Points Done** | 24 / 24 (all children, incl. optional/future) |
 
 ## User Story
 As a **player**, I want to shift into dangerous, randomly generated rifts so that every run is a new risk-and-reward challenge.
@@ -19,7 +19,7 @@ As a **player**, I want to shift into dangerous, randomly generated rifts so tha
 - [x] [#15 Rift room chunks and spawns](PBI-15-Rift-room-chunks-and-spawns)
 - [x] [#17 Mini-boss with dual exits](PBI-17-Mini-boss-with-dual-exits)
 - [x] [#18 Death penalty and keep slot](PBI-18-Death-penalty-and-keep-slot)
-- [ ] [#25 Special rifts with power-ups](PBI-25-Special-rifts-with-power-ups) *(future)*
+- [x] [#25 Special rifts with power-ups](PBI-25-Special-rifts-with-power-ups) *(future)*
 
 ## Acceptance Criteria
 - [x] All required child PBIs ([#13 Rift entrance and transition](PBI-13-Rift-entrance-and-transition)–[#15 Rift room chunks and spawns](PBI-15-Rift-room-chunks-and-spawns), [#17 Mini-boss with dual exits](PBI-17-Mini-boss-with-dual-exits), [#18 Death penalty and keep slot](PBI-18-Death-penalty-and-keep-slot)) are closed and meet their acceptance criteria
