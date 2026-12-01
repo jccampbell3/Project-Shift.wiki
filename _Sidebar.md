@@ -50,3 +50,4 @@
 - ✅ [#1 Initial project setup](PBI-1-Initial-project-setup)
 - ✅ [#24 Select and import art asset pack](PBI-24-Select-and-import-art-asset-pack)
 - ✅ [#59 Remove test starting coins](PBI-59-Remove-test-starting-coins)
+- ✅ [#64 Game feel touch-ups](PBI-64-Game-feel-touch-ups)

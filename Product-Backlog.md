@@ -4,7 +4,7 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 
 **Required for Dec 7:** 21 of 21 items done, 66 of 66 story points.
 
-**Total backlog:** 34 PBIs (28 work items + 6 epics), 28 work items done (90 of 90 story points), all 6 epics closed.
+**Total backlog:** 35 PBIs (29 work items + 6 epics), 29 work items done (95 of 95 story points), all 6 epics closed.
 
 ## Completed
 
@@ -38,6 +38,7 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 | [#26](PBI-26-Skill-milestone-unlocks) | Skill milestone unlocks | Feature | Future | 3 | Done |
 | [#27](PBI-27-Ranged-combat) | Ranged combat | Feature | Future | 5 | Done |
 | [#59](PBI-59-Remove-test-starting-coins) | Remove test starting coins | Tech Debt | Required (Dec 7) | 1 | Done |
+| [#64](PBI-64-Game-feel-touch-ups) | Game feel touch-ups | Feature | Polish (before Sprint 2) | 5 | Done |
 
 ## Open: Required (Dec 7)
 
@@ -122,3 +123,4 @@ _No child PBIs. The epic was built together with [#26](PBI-26-Skill-milestone-un
 | [#1](PBI-1-Initial-project-setup) | Initial project setup | Tech Debt | Required (Dec 7) | 3 | Done |
 | [#24](PBI-24-Select-and-import-art-asset-pack) | Select and import art asset pack | Knowledge Acquisition | Optional | 3 | Done |
 | [#59](PBI-59-Remove-test-starting-coins) | Remove test starting coins | Tech Debt | Required (Dec 7) | 1 | Done |
+| [#64](PBI-64-Game-feel-touch-ups) | Game feel touch-ups | Feature | Polish (before Sprint 2) | 5 | Done |
