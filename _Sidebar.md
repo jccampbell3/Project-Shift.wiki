@@ -45,6 +45,27 @@
 - ✅ [#18 Death penalty and keep slot](PBI-18-Death-penalty-and-keep-slot)
 - ✅ [#25 Special rifts with power-ups](PBI-25-Special-rifts-with-power-ups)
 
+**⬜ [Rift Expansion](PBI-78-Rift-Expansion)**
+
+- ⬜ [#66 Branching 2D rift layouts](PBI-66-Branching-2D-rift-layouts)
+- ⬜ [#67 Rift room library expansion](PBI-67-Rift-room-library-expansion)
+- ⬜ [#68 Rift modifiers](PBI-68-Rift-modifiers) *(stretch)*
+- ⬜ [#69 Biome-themed rifts](PBI-69-Biomethemed-rifts) *(stretch)*
+- ⬜ [#70 Rift depth tiers](PBI-70-Rift-depth-tiers) *(stretch)*
+
+**⬜ [Enemy Variety](PBI-79-Enemy-Variety)**
+
+- ⬜ [#71 Ranged enemy (Spitter)](PBI-71-Ranged-enemy-Spitter)
+- ⬜ [#72 Flying enemy (Bat)](PBI-72-Flying-enemy-Bat)
+- ⬜ [#73 Elite enemies](PBI-73-Elite-enemies)
+- ⬜ [#74 Heavy enemy (Shieldbearer)](PBI-74-Heavy-enemy-Shieldbearer) *(stretch)*
+
+**⬜ [Game Shell & Story](PBI-80-Game-Shell-Story)**
+
+- ⬜ [#75 Main and pause menus](PBI-75-Main-and-pause-menus)
+- ⬜ [#76 Story intro](PBI-76-Story-intro)
+- ⬜ [#77 Mini tutorial](PBI-77-Mini-tutorial)
+
 **Other**
 
 - ✅ [#1 Initial project setup](PBI-1-Initial-project-setup)

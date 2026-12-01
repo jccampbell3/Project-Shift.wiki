@@ -4,7 +4,9 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 
 **Required for Dec 7:** 21 of 21 items done, 66 of 66 story points.
 
-**Total backlog:** 35 PBIs (29 work items + 6 epics), 29 work items done (95 of 95 story points), all 6 epics closed.
+**Sprint 2 (Dec 1 – Dec 7):** 0 of 8 committed items done (0 of 33 story points), plus 4 stretch items (14 story points).
+
+**Total backlog:** 50 PBIs (41 work items + 9 epics), 29 work items done (95 of 142 story points), 6 of 9 epics closed.
 
 ## Completed
 
@@ -40,6 +42,28 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 | [#59](PBI-59-Remove-test-starting-coins) | Remove test starting coins | Tech Debt | Required (Dec 7) | 1 | Done |
 | [#64](PBI-64-Game-feel-touch-ups) | Game feel touch-ups | Feature | Polish (before Sprint 2) | 5 | Done |
 
+## Open: Sprint 2 (committed)
+
+| # | PBI | Type | Priority | Points | Status |
+|---|---|---|---|---|---|
+| [#66](PBI-66-Branching-2D-rift-layouts) | Branching 2D rift layouts | Feature | Sprint 2 | 8 | Open |
+| [#67](PBI-67-Rift-room-library-expansion) | Rift room library expansion | Feature | Sprint 2 | 5 | Open |
+| [#71](PBI-71-Ranged-enemy-Spitter) | Ranged enemy (Spitter) | Feature | Sprint 2 | 3 | Open |
+| [#72](PBI-72-Flying-enemy-Bat) | Flying enemy (Bat) | Feature | Sprint 2 | 3 | Open |
+| [#73](PBI-73-Elite-enemies) | Elite enemies | Feature | Sprint 2 | 3 | Open |
+| [#75](PBI-75-Main-and-pause-menus) | Main and pause menus | Feature | Sprint 2 | 3 | Open |
+| [#76](PBI-76-Story-intro) | Story intro | Feature | Sprint 2 | 5 | Open |
+| [#77](PBI-77-Mini-tutorial) | Mini tutorial | Feature | Sprint 2 | 3 | Open |
+
+## Open: Sprint 2 (stretch)
+
+| # | PBI | Type | Priority | Points | Status |
+|---|---|---|---|---|---|
+| [#68](PBI-68-Rift-modifiers) | Rift modifiers | Feature | Sprint 2 (stretch) | 3 | Open |
+| [#69](PBI-69-Biomethemed-rifts) | Biome-themed rifts | Feature | Sprint 2 (stretch) | 3 | Open |
+| [#70](PBI-70-Rift-depth-tiers) | Rift depth tiers | Feature | Sprint 2 (stretch) | 5 | Open |
+| [#74](PBI-74-Heavy-enemy-Shieldbearer) | Heavy enemy (Shieldbearer) | Feature | Sprint 2 (stretch) | 3 | Open |
+
 ## Open: Required (Dec 7)
 
 _None. Every item here is done._
@@ -62,6 +86,9 @@ _None. Every future item is done._
 | [#31](PBI-31-Progression) | Progression | Epic | Required (Dec 7) | 20 | Done (7/7 done) |
 | [#32](PBI-32-Economy) | Economy | Epic | Required (Dec 7) | 15 | Done (5/5 done) |
 | [#33](PBI-33-Rifts) | Rifts | Epic | Required (Dec 7) | 24 | Done (6/6 done) |
+| [#78](PBI-78-Rift-Expansion) | Rift Expansion | Epic | Sprint 2 | 24 | Open (0/5 done) |
+| [#79](PBI-79-Enemy-Variety) | Enemy Variety | Epic | Sprint 2 | 12 | Open (0/4 done) |
+| [#80](PBI-80-Game-Shell-Story) | Game Shell & Story | Epic | Sprint 2 | 11 | Open (0/3 done) |
 
 ### [Expanded open world](PBI-28-Expanded-open-world)
 
@@ -115,6 +142,33 @@ _No child PBIs. The epic was built together with [#26](PBI-26-Skill-milestone-un
 | [#17](PBI-17-Mini-boss-with-dual-exits) | Mini-boss with dual exits | Feature | Required (Dec 7) | 5 | Done |
 | [#18](PBI-18-Death-penalty-and-keep-slot) | Death penalty and keep slot | Feature | Required (Dec 7) | 3 | Done |
 | [#25](PBI-25-Special-rifts-with-power-ups) | Special rifts with power-ups | Feature | Future | 5 | Done |
+
+### [Rift Expansion](PBI-78-Rift-Expansion)
+
+| # | PBI | Type | Priority | Points | Status |
+|---|---|---|---|---|---|
+| [#66](PBI-66-Branching-2D-rift-layouts) | Branching 2D rift layouts | Feature | Sprint 2 | 8 | Open |
+| [#67](PBI-67-Rift-room-library-expansion) | Rift room library expansion | Feature | Sprint 2 | 5 | Open |
+| [#68](PBI-68-Rift-modifiers) | Rift modifiers | Feature | Sprint 2 (stretch) | 3 | Open |
+| [#69](PBI-69-Biomethemed-rifts) | Biome-themed rifts | Feature | Sprint 2 (stretch) | 3 | Open |
+| [#70](PBI-70-Rift-depth-tiers) | Rift depth tiers | Feature | Sprint 2 (stretch) | 5 | Open |
+
+### [Enemy Variety](PBI-79-Enemy-Variety)
+
+| # | PBI | Type | Priority | Points | Status |
+|---|---|---|---|---|---|
+| [#71](PBI-71-Ranged-enemy-Spitter) | Ranged enemy (Spitter) | Feature | Sprint 2 | 3 | Open |
+| [#72](PBI-72-Flying-enemy-Bat) | Flying enemy (Bat) | Feature | Sprint 2 | 3 | Open |
+| [#73](PBI-73-Elite-enemies) | Elite enemies | Feature | Sprint 2 | 3 | Open |
+| [#74](PBI-74-Heavy-enemy-Shieldbearer) | Heavy enemy (Shieldbearer) | Feature | Sprint 2 (stretch) | 3 | Open |
+
+### [Game Shell & Story](PBI-80-Game-Shell-Story)
+
+| # | PBI | Type | Priority | Points | Status |
+|---|---|---|---|---|---|
+| [#75](PBI-75-Main-and-pause-menus) | Main and pause menus | Feature | Sprint 2 | 3 | Open |
+| [#76](PBI-76-Story-intro) | Story intro | Feature | Sprint 2 | 5 | Open |
+| [#77](PBI-77-Mini-tutorial) | Mini tutorial | Feature | Sprint 2 | 3 | Open |
 
 ### Not in an epic
 
