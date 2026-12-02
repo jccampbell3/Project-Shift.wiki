@@ -2,20 +2,20 @@
 
 | | |
 |---|---|
-| **Status** | Open (1/5 done) |
+| **Status** | Open (2/5 done) |
 | **Type** | Epic |
 | **Priority** | Sprint 2 |
 | **Sprint** | Sprint 2 – Rifts, Enemies & Story |
 | **Story Points** | 24 |
 | **GitHub Issue** | [#78](https://github.com/jccampbell3/Project-Shift/issues/78) |
-| **Points Done** | 8 / 24 |
+| **Points Done** | 13 / 24 |
 
 ## User Story
 As a **player**, I want rifts with deeper random generation and much more variety, so that every run feels new.
 
 ## Tasks
 - [x] [#66](PBI-66-Branching-2D-rift-layouts) Feature: Branching 2D rift layouts
-- [ ] [#67](PBI-67-Rift-room-library-expansion) Feature: Rift room library expansion
+- [x] [#67](PBI-67-Rift-room-library-expansion) Feature: Rift room library expansion
 - [ ] [#68](PBI-68-Rift-modifiers) Feature: Rift modifiers *(stretch)*
 - [ ] [#69](PBI-69-Biomethemed-rifts) Feature: Biome-themed rifts *(stretch)*
 - [ ] [#70](PBI-70-Rift-depth-tiers) Feature: Rift depth tiers *(stretch)*
