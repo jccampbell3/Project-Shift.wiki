@@ -2,19 +2,19 @@
 
 | | |
 |---|---|
-| **Status** | Open (0/3 done) |
+| **Status** | Open (1/3 done) |
 | **Type** | Epic |
 | **Priority** | Sprint 2 |
 | **Sprint** | Sprint 2 – Rifts, Enemies & Story |
 | **Story Points** | 11 |
 | **GitHub Issue** | [#80](https://github.com/jccampbell3/Project-Shift/issues/80) |
-| **Points Done** | 0 / 11 |
+| **Points Done** | 3 / 11 |
 
 ## User Story
 As a **player**, I want a title screen, a story to start me off and a short tutorial, so that the game feels complete from the first minute.
 
 ## Tasks
-- [ ] [#75](PBI-75-Main-and-pause-menus) Feature: Main and pause menus
+- [x] [#75](PBI-75-Main-and-pause-menus) Feature: Main and pause menus
 - [ ] [#76](PBI-76-Story-intro) Feature: Story intro
 - [ ] [#77](PBI-77-Mini-tutorial) Feature: Mini tutorial
 

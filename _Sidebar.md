@@ -62,7 +62,7 @@
 
 **⬜ [Game Shell & Story](PBI-80-Game-Shell-Story)**
 
-- ⬜ [#75 Main and pause menus](PBI-75-Main-and-pause-menus)
+- ✅ [#75 Main and pause menus](PBI-75-Main-and-pause-menus)
 - ⬜ [#76 Story intro](PBI-76-Story-intro)
 - ⬜ [#77 Mini tutorial](PBI-77-Mini-tutorial)
 
