@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Status** | Open (2/4 done) |
+| **Status** | Open (3/4 done) |
 | **Type** | Epic |
 | **Priority** | Sprint 2 |
 | **Sprint** | Sprint 2 – Rifts, Enemies & Story |
 | **Story Points** | 12 |
 | **GitHub Issue** | [#79](https://github.com/jccampbell3/Project-Shift/issues/79) |
-| **Points Done** | 6 / 12 |
+| **Points Done** | 9 / 12 |
 
 ## User Story
 As a **player**, I want more kinds of enemies with different ways of attacking, so that combat stays interesting.
@@ -16,7 +16,7 @@ As a **player**, I want more kinds of enemies with different ways of attacking, 
 ## Tasks
 - [x] [#71](PBI-71-Ranged-enemy-Spitter) Feature: Ranged enemy (Spitter)
 - [x] [#72](PBI-72-Flying-enemy-Bat) Feature: Flying enemy (Bat)
-- [ ] [#73](PBI-73-Elite-enemies) Feature: Elite enemies
+- [x] [#73](PBI-73-Elite-enemies) Feature: Elite enemies
 - [ ] [#74](PBI-74-Heavy-enemy-Shieldbearer) Feature: Heavy enemy (Shieldbearer) *(stretch)*
 
 ## Acceptance Criteria

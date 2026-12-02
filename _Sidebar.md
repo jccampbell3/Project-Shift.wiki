@@ -57,7 +57,7 @@
 
 - ✅ [#71 Ranged enemy (Spitter)](PBI-71-Ranged-enemy-Spitter)
 - ✅ [#72 Flying enemy (Bat)](PBI-72-Flying-enemy-Bat)
-- ⬜ [#73 Elite enemies](PBI-73-Elite-enemies)
+- ✅ [#73 Elite enemies](PBI-73-Elite-enemies)
 - ⬜ [#74 Heavy enemy (Shieldbearer)](PBI-74-Heavy-enemy-Shieldbearer) *(stretch)*
 
 **⬜ [Game Shell & Story](PBI-80-Game-Shell-Story)**
