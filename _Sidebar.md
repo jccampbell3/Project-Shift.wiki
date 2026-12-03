@@ -64,7 +64,7 @@
 
 - ✅ [#75 Main and pause menus](PBI-75-Main-and-pause-menus)
 - ⬜ [#76 Story intro](PBI-76-Story-intro)
-- ⬜ [#77 Mini tutorial](PBI-77-Mini-tutorial)
+- ✅ [#77 Mini tutorial](PBI-77-Mini-tutorial)
 
 **Other**
 
