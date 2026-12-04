@@ -60,10 +60,10 @@
 - ✅ [#73 Elite enemies](PBI-73-Elite-enemies)
 - ⬜ [#74 Heavy enemy (Shieldbearer)](PBI-74-Heavy-enemy-Shieldbearer) *(stretch)*
 
-**⬜ [Game Shell & Story](PBI-80-Game-Shell-Story)**
+**✅ [Game Shell & Story](PBI-80-Game-Shell-Story)**
 
 - ✅ [#75 Main and pause menus](PBI-75-Main-and-pause-menus)
-- ⬜ [#76 Story intro](PBI-76-Story-intro)
+- ✅ [#76 Story intro](PBI-76-Story-intro)
 - ✅ [#77 Mini tutorial](PBI-77-Mini-tutorial)
 
 **Other**

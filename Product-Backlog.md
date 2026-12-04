@@ -4,9 +4,9 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 
 **Required for Dec 7:** 21 of 21 items done, 66 of 66 story points.
 
-**Sprint 2 (Dec 1 – Dec 7):** 7 of 8 committed items done (28 of 33 story points), plus 4 stretch items (14 story points).
+**Sprint 2 (Dec 1 – Dec 7):** 8 of 8 committed items done (33 of 33 story points), plus 4 stretch items (14 story points).
 
-**Total backlog:** 50 PBIs (41 work items + 9 epics), 36 work items done (123 of 142 story points), 6 of 9 epics closed.
+**Total backlog:** 50 PBIs (41 work items + 9 epics), 37 work items done (128 of 142 story points), 7 of 9 epics closed.
 
 ## Completed
 
@@ -48,12 +48,11 @@ Every product backlog item (PBI) for Project Shift, completed and open. Each ite
 | [#73](PBI-73-Elite-enemies) | Elite enemies | Feature | Sprint 2 | 3 | Done |
 | [#75](PBI-75-Main-and-pause-menus) | Main and pause menus | Feature | Sprint 2 | 3 | Done |
 | [#77](PBI-77-Mini-tutorial) | Mini tutorial | Feature | Sprint 2 | 3 | Done |
+| [#76](PBI-76-Story-intro) | Story intro | Feature | Sprint 2 | 5 | Done |
 
 ## Open: Sprint 2 (committed)
 
-| # | PBI | Type | Priority | Points | Status |
-|---|---|---|---|---|---|
-| [#76](PBI-76-Story-intro) | Story intro | Feature | Sprint 2 | 5 | Open |
+_None. Every committed Sprint 2 item is done._
 
 ## Open: Sprint 2 (stretch)
 
@@ -88,7 +87,7 @@ _None. Every future item is done._
 | [#33](PBI-33-Rifts) | Rifts | Epic | Required (Dec 7) | 24 | Done (6/6 done) |
 | [#78](PBI-78-Rift-Expansion) | Rift Expansion | Epic | Sprint 2 | 24 | Open (2/5 done) |
 | [#79](PBI-79-Enemy-Variety) | Enemy Variety | Epic | Sprint 2 | 12 | Open (3/4 done) |
-| [#80](PBI-80-Game-Shell-Story) | Game Shell & Story | Epic | Sprint 2 | 11 | Open (2/3 done) |
+| [#80](PBI-80-Game-Shell-Story) | Game Shell & Story | Epic | Sprint 2 | 11 | Done (3/3 done) |
 
 ### [Expanded open world](PBI-28-Expanded-open-world)
 
@@ -167,7 +166,7 @@ _No child PBIs. The epic was built together with [#26](PBI-26-Skill-milestone-un
 | # | PBI | Type | Priority | Points | Status |
 |---|---|---|---|---|---|
 | [#75](PBI-75-Main-and-pause-menus) | Main and pause menus | Feature | Sprint 2 | 3 | Done |
-| [#76](PBI-76-Story-intro) | Story intro | Feature | Sprint 2 | 5 | Open |
+| [#76](PBI-76-Story-intro) | Story intro | Feature | Sprint 2 | 5 | Done |
 | [#77](PBI-77-Mini-tutorial) | Mini tutorial | Feature | Sprint 2 | 3 | Done |
 
 ### Not in an epic
